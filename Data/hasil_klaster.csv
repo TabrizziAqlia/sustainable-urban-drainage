@@ -1,0 +1,35 @@
+provinsi,kejadian,warga_terdampak,rumah_terendam,korban_jiwa,tingkat
+Nusa Tenggara Barat,291,665289,91778,32,Sedang
+Gorontalo,141,288138,67171,6,Sedang
+Sulawesi Tenggara,87,70062,12541,10,Rendah
+Daerah Istimewa Yogyakarta,24,7096,1800,3,Rendah
+Jawa Tengah,654,5012334,893650,56,Tinggi
+Banten,266,712593,119344,16,Sedang
+Jawa Timur,635,1760875,356720,42,Tinggi
+Maluku Utara,162,118372,17349,31,Rendah
+Maluku,94,72519,11325,7,Rendah
+Sulawesi Selatan,332,1492329,198432,27,Sedang
+DKI Jakarta,114,114749,13063,11,Rendah
+Jawa Barat,924,3388827,782219,68,Tinggi
+Papua,72,279122,18547,56,Rendah
+Nusa Tenggara Timur,172,764149,65874,268,Tinggi
+Bali,43,63564,6244,29,Rendah
+Riau,316,999025,215215,1,Sedang
+Kepulauan Riau,32,30713,6324,7,Rendah
+Sulawesi Barat,92,165589,28317,8,Rendah
+Sulawesi Tengah,465,262516,46554,23,Sedang
+Sulawesi Utara,111,191830,39653,21,Rendah
+Papua Barat,57,46949,11099,23,Rendah
+Sumatera Utara,473,2054450,447284,294,Tinggi
+Bangka Belitung,40,17398,3954,0,Rendah
+Sumatera Barat,250,607067,146045,271,Tinggi
+Sumatera Selatan,229,1010080,170789,22,Sedang
+Jambi,136,461327,134636,9,Sedang
+Lampung,189,404282,90245,24,Sedang
+Bengkulu,91,141168,30876,1,Rendah
+Aceh,406,2403618,494849,140,Tinggi
+Kalimantan Barat,209,2377313,491617,22,Sedang
+Kalimantan Tengah,218,1477841,316127,8,Sedang
+Kalimantan Selatan,211,1896034,439917,36,Sedang
+Kalimantan Timur,212,529393,148556,11,Sedang
+Kalimantan Utara,66,286070,44801,3,Rendah
